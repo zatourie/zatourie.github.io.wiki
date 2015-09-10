@@ -1,13 +1,15 @@
 Github Pages를 이용해서 웹싸이트를 운영시 경험하는 것들을 기록할 곳.
 
-# 컨텐트 관리와 조회가 다른 곳에서 이루어진다.
+### 컨텐트 관리와 조회가 다른 곳에서 이루어진다.
 
 이건 익숙하지 않아서 발생하는 문제일수도 있겠는데, 글쓰기, 수정하기와 조회하기가 각각 Git을 이용한 코딩작업과 브라우저에서 웹싸이트를 조회하는 작업이 양분화된다. 기존 블로그나 위키가 브라우저 한 창에서 모든 것을 하던 것에 비해 정신없음.
 
-# Page build failure
+### Page build failure
 
 아직 markdown과 jekyll 문법이 익숙치 않아, 자주 Page build failure 메일을 받는다. 문제는 오류내용이 전혀 전달되지 않는다는 것. 디버깅을 하려니 결국 로컬에 Github Pages와 동일한 Ruby+Jekyll 환경을 만들어서 컴파일해봐야한다. 다행인 것은 Github에서 github-pages 라는 gem을 관리하고 있다는 것. 
 
-'gem install github-pages'
+~~~ bash
+gem install github-pages
+~~~
  
 면 Github의 모든 gem들이 한꺼번에 설치되긴 하니 일이 많이 수월하긴하다. 루비가 설치되어있는 mac에서 작업하니 더 좋은데, 이래서 맥맥 하는건가. 윈도우에서 루비부터 설치할 생각하니 머리가 복잡해진다.
