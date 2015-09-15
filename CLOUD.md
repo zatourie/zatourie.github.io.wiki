@@ -19,7 +19,11 @@
     * Heroku
 
 
+* 데이터가 분산되어있으면 Integrity는 어떻게 통제하나
+
+
   
 ----
 
 https://en.wikipedia.org/wiki/Cloud_computing
+http://www.forbes.com/sites/mikekavis/2014/06/27/clouds-next-big-wave-mission-critical-applications/
