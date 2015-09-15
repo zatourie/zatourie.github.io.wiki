@@ -10,6 +10,8 @@
 * [Heartbeat Service:시스템 생사여부 확인 서비스](heartbeat)
 * [취합서비스](data_gathering)
 * [CDN Service](cdn)
+* [Log parser](logparser)
+
 
 
 
