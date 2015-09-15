@@ -25,5 +25,6 @@
   
 ----
 
-https://en.wikipedia.org/wiki/Cloud_computing
-http://www.forbes.com/sites/mikekavis/2014/06/27/clouds-next-big-wave-mission-critical-applications/
+* https://en.wikipedia.org/wiki/Cloud_computing
+* http://www.forbes.com/sites/mikekavis/2014/06/27/clouds-next-big-wave-mission-critical-applications/
+* http://www.ericsson.com/spotlight/cloud/blog/2015/03/12/data-integrity-cloud/
