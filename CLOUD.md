@@ -1,4 +1,4 @@
-* Define first
+* 정의 먼저
 * What is CLOUD? 
 
 ![CLOUD Image](http://posterspb.ru/uploads/Innovative-Automation-durch-die-Cloud-26970672.jpg)
