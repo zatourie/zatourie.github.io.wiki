@@ -3,6 +3,7 @@
 ## Draft
 
 * [Github Pages를 이용한 웹싸이트 운영기](github_pages_log)
+* [클라우드?](CLOUD)
 
 ## 만들어보고 싶은 것
 
